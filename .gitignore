@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.kilo/
+PeerMusic/
+probe/
+reconstruct/
